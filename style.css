@@ -95,6 +95,16 @@ h3 {
     font-family: corben,serif;
 }
 
+.section-attachments {
+    white-space: normal;
+}
+
+.section-attachments,
+.section-attachments strong,
+.section-attachments a {
+    display: inline !important;
+}
+
 /* Grid Layout */
 .grid-container {
     margin: auto;

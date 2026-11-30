@@ -1,0 +1,25 @@
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+/secrets/
+/credentials/
+
+# Keep private working documents outside the public site
+/private/
+/drafts/
+/tmp/
+
+# Local tooling and generated files
+.vscode/
+.idea/
+.venv/
+__pycache__/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
